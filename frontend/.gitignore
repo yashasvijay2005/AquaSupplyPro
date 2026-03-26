@@ -17,4 +17,30 @@ psd
 thumb
 sketch
 
+# Vite
+dist/
+.vite/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+
+# Build output
+build/
+
+# Temporary files
+.tmp/
+temp/
+
 # End of https://www.toptal.com/developers/gitignore/api/react

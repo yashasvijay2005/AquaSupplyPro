@@ -85,8 +85,8 @@ export default function DashboardLayout({ children }) {
                                 to={item.path}
                                 onClick={() => setSidebarOpen(false)}
                                 className={`flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all duration-200 group ${isActive
-                                        ? 'bg-gradient-to-r from-sky-500/20 to-blue-500/10 text-sky-300 shadow-sm'
-                                        : 'text-slate-400 hover:text-white hover:bg-slate-700/40'
+                                    ? 'bg-gradient-to-r from-sky-500/20 to-blue-500/10 text-sky-300 shadow-sm'
+                                    : 'text-slate-400 hover:text-white hover:bg-slate-700/40'
                                     }`}
                             >
                                 <Icon className={`w-5 h-5 shrink-0 transition-colors ${isActive ? 'text-sky-400' : 'text-slate-500 group-hover:text-slate-300'}`} />
